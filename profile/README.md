@@ -1,29 +1,18 @@
-# noll.to
+## noll.to
 
-**Translate sensitive files without worry.**
+Privacy-first translation for documents, text, and images—preserving formatting.
 
-Privacy-first document translation for teams who care about confidentiality. Your layouts stay intact, your files get deleted after download, and there are zero logs.
+## How It Works
 
-### ✨ How It Works
+Upload → Translate → Download → Gone. Zero logs. Zero retention.
 
-1. **Upload** your document — PDF, DOCX, PPTX, and more
-2. **Translate** with an enterprise-grade engine
-3. **Download** your perfectly formatted file
-4. **Gone** — your files are deleted. No logs. No retention.
+## Why noll.to
 
-### 🔒 Why noll.to
+- 🔒 **Zero data retention** — files deleted after download
+- 📐 **Layout preservation** — diagrams, screenshots, annotations stay intact
+- 🌐 **No install** — just a browser
+- 💰 **Predictable pricing** — simple per-page pricing
 
-- **Zero data retention** — files are deleted after download
-- **Layout preservation** — diagrams, screenshots, annotations stay where they belong
-- **No install required** — just a browser
-- **Predictable pricing** — simple per-page pricing
-- **Used where secrecy matters** — legal, finance, healthcare, government
+## Links
 
-### 🔗 Links
-
-- 🌐 [noll.to](https://noll.to)
-- 🧩 [Raycast Extension](https://www.raycast.com/store) — translate from your launcher
-
----
-
-*Your documents deserve better. This is better.*
+[noll.to](https://noll.to) · [Raycast Extension](https://github.com/noll-to/raycast)
